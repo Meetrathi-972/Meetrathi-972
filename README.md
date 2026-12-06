@@ -1,22 +1,34 @@
 # Meet Rathi
 
-I'm an M.S. Computer Science student and graduate teaching assistant at Stony Brook University. I build computer vision and multimodal ML systems, with an emphasis on reproducible evaluation and practical inference.
+I build computer vision systems that find, track, and reason about what's in images. I'm pursuing an M.S. in Computer Science at Stony Brook University, where I also work as a graduate teaching assistant.
 
 [Portfolio](https://meet-rathi-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/meetrathi97/)
 
-## Selected projects
+## Selected work
 
-| Project | What to explore |
-| --- | --- |
-| [Visual Task Factory](https://github.com/Meetrathi-972/visual-task-factory) | Team benchmark with eight independently validated visual reasoning tasks, a Docker reproduction workflow, and scored multimodal model responses. |
-| [VisDrone Tracklet Association](https://github.com/Meetrathi-972/visdrone-tracklet-association) | Aerial video tracking experiments with tracklet construction, appearance features, and a runnable KD-tree association demo. |
-| [CLIP Person Retrieval](https://github.com/Meetrathi-972/CV_class) | CLIP training and TensorRT inference experiments, ONNX export, and a CPU demo for Recall@K and mAP. |
-| [Feature Matching Under Rotation](https://github.com/Meetrathi-972/feature-matching-rotation) | Evaluate SIFT and optionally SuperPoint with LightGlue against known image rotations. The repo includes match visualizations and corner-error measurements. |
-| [Semantic Book Recommender](https://github.com/Meetrathi-972/Book-Recommender-System-with-llms) | Gradio search interface using sentence embeddings and Chroma, with category and tone controls. |
+### Visual Task Factory
 
-## Experience
+My Innodata Hackathon team built a benchmark for testing where multimodal models fail on generated visuals. The release includes **8 independently validated tasks and 16 scored model responses**, with a Docker workflow to regenerate the tasks and verify their fingerprints.
 
-- **Stony Brook University** · Graduate teaching assistant in Computer Science.
-- **Zyapaar** · AI engineering intern. Built multilingual supplier retrieval workflows and helped develop regression tests for agent responses.
+[Source](https://github.com/Meetrathi-972/visual-task-factory) · [Evaluation report](https://github.com/Meetrathi-972/visual-task-factory/blob/main/EVALUATION_REPORT.md)
 
-**Tools:** Python, PyTorch, OpenCV, ONNX, TensorRT, and Docker.
+### VisDrone tracklet association
+
+I explored how to reconnect short object tracks after gaps in aerial video. The repo includes the feature extraction and KD-tree matching notebooks, plus a runnable synthetic example that proposes a link across a gap.
+
+[Source and quickstart](https://github.com/Meetrathi-972/visdrone-tracklet-association)
+
+[<img src="https://raw.githubusercontent.com/Meetrathi-972/visdrone-tracklet-association/main/examples/association.png" alt="Two trajectory plots showing three synthetic tracklets before and after adding a candidate link across a gap" width="560">](https://github.com/Meetrathi-972/visdrone-tracklet-association/blob/main/examples/association.png)
+
+### CLIP text-to-image retrieval
+
+For my undergraduate research, I explored efficient text-based person search. This repo collects the CLIP training, ONNX export, and TensorRT experiments. The CPU example computes Recall@K and mAP from labeled embeddings.
+
+[Source](https://github.com/Meetrathi-972/CV_class) · [Metrics code](https://github.com/Meetrathi-972/CV_class/blob/main/retrieval_metrics.py)
+
+## Experience and recognition
+
+- **AI Engineering Intern, Zyapaar · May–July 2026.** Built multilingual supplier retrieval workflows for Sourceasy and developed regression tests for agent responses.
+- **Second place, ISEC Software Defect Challenge · 2025.** My team built an ML system that classified software bug reports into five priority levels. [Ahmedabad University write-up](https://ahduni.edu.in/academics/schools-centres/school-of-engineering-and-applied-science/news/advanced-machine-learning-models-to-enhance-software-reliability/)
+
+I'm looking for **Summer 2027 internships** in computer vision, ML engineering, and applied research.
